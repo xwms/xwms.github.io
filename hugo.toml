@@ -1,0 +1,78 @@
+baseURL = 'https://xwms.github.io/'
+locale = 'zh-cn'
+title = "X_watermelons' Blog"
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+hasCJKLanguage = true
+defaultContentLanguage = 'zh'
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  tag = 'tags'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+  section = ['HTML', 'RSS']
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+
+[params]
+  description = 'X_watermelons 的技术博客 —— 记录、分享与沉淀。'
+  author = 'X_watermelons'
+  DateFormat = '2006-01-02'
+  defaultTheme = 'auto'
+  mainSections = ['posts']
+
+  ShowReadingTime = true
+  ShowWordCount = false
+  ShowShareButtons = false
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowRssButtonInSectionTermList = true
+
+  [params.homeInfoParams]
+    Title = 'Hi，我是 X_watermelons'
+    Content = '这里记录我在开发、开源项目和技术社团里踩过的坑与学到的经验。'
+
+  [[params.socialIcons]]
+    name = 'github'
+    title = 'GitHub'
+    url = 'https://github.com/xwms'
+
+  [params.search]
+    contentlength = 2000
+
+[menu]
+  [[menu.main]]
+    identifier = 'posts'
+    name = '文章'
+    url = '/posts/'
+    weight = 10
+  [[menu.main]]
+    identifier = 'archives'
+    name = '归档'
+    url = '/archives/'
+    weight = 20
+  [[menu.main]]
+    identifier = 'tags'
+    name = '标签'
+    url = '/tags/'
+    weight = 30
+  [[menu.main]]
+    identifier = 'search'
+    name = '搜索'
+    url = '/search/'
+    weight = 40
+  [[menu.main]]
+    identifier = 'about'
+    name = '关于'
+    url = '/about/'
+    weight = 50
