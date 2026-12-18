@@ -23,11 +23,13 @@ description = '用 Hugo + PaperMod + GitHub Actions 搭一个只属于自己的�
 写文章只需要写 Markdown 文件，剩下的交给流水线：
 
 ```bash
-hugo new content posts/my-new-post.md
-# 编辑 content/posts/my-new-post.md
+hugo new content posts/my-new-post/index.md
+# 编辑 content/posts/my-new-post/index.md，图片也放这个文件夹
 hugo server -D   # 本地预览 http://localhost:1313
 git add . && git commit -m "post: my new post" && git push
 ```
+
+要放图片的话，直接把图片放进文章所在的文件夹，正文里用 `![说明](图片名.png)` 引用即可。
 
 ## 接下来会写什么
 
